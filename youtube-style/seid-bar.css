@@ -11,18 +11,7 @@
   cursor: pointer;
 }
 
-@media (min-width: 1100px) {
-  .seid-bar{
-    width: 150px;
-  }
-  body{
-    padding-left: 170px;
-    
-  }
-  .sider-link{
-    background-color: red;
-  }
-}
+
 
 .sider-link {
   display: flex;
@@ -48,4 +37,11 @@
   justify-content: center;
   align-items: center;
 
+}
+@media (max-width: 600px) {
+  .seid-bar{
+    display: none;
+  }
+  
+  
 }

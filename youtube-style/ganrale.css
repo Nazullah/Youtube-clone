@@ -13,3 +13,8 @@ p {
     text-decoration: none;
     color: black;
   }
+  @media(max-width:600px){
+    body{
+      padding: 65px 10px 0 10px;
+    }
+  }
